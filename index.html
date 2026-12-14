@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atomy Finezyme (Renewal) | Plant-Based Digestive Enzyme Powder — Atomy USA</title>
+  <meta name="description" content="Atomy Finezyme (Renewal) — Refreshing pineapple-flavored plant-based enzyme dietary supplement with 5 key digestive enzymes, 3 vitamin B coenzymes, and 30% freeze-dried pineapple powder. Explore US member pricing, PV, and free sign-up.">
+  <style>
+    :root {
+      --atomy-blue: #004A99;
+      --atomy-sky: #00A0E9;
+      --atomy-teal: #006B7D;
+      --fine-amber: #C98A00;
+      --fine-amber-dark: #9A6700;
+      --fine-gold-light: #FFFBEB;
+      --fine-leaf: #2E7D32;
+      --fine-leaf-soft: #F1F8F2;
+      --bg-page: #F4F6F9;
+      --bg-card: #FFFFFF;
+      --text-main: #1A2230;
+      --text-muted: #526075;
+      --border-light: #E2E8F0;
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.08);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-size: 16px;
+      line-height: 1.65;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Layout Container (Mobile vs PC Mode) */
+    .page-shell {
+      width: 100%;
+      max-width: 460px;
+      margin: 0 auto;
+      background: var(--bg-page);
+      transition: max-width 0.25s ease;
+      padding-bottom: 48px;
+    }
+
+    body.view-pc .page-shell {
+      max-width: 1040px;
+    }
+
+    /* Top Control Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 14px;
+    }
+
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--atomy-blue);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--atomy-sky), var(--atomy-blue));
+      display: inline-block;
+    }
+
+    .controls-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+    }
+
+    .seg-group {
+      display: inline-flex;
+      background: #EEF2F7;
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid #DCE4EE;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      min-height: 30px;
+    }
+
+    .seg-btn.active {
+      background: #FFFFFF;
+      color: var(--atomy-blue);
+      box-shadow: 0 2px 6px rgba(0, 74, 153, 0.14);
+    }
+
+    .seg-btn.lang-btn.active {
+      background: var(--atomy-blue);
+      color: #FFFFFF;
+    }
+
+    /* Main Content Padding */
+    .content-wrap {
+      padding: 16px 14px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    body.view-pc .content-wrap {
+      padding: 24px 20px 0;
+      gap: 24px;
+    }
+
+    /* Card Section Base */
+    .card-section {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(226, 232, 240, 0.85);
+    }
+
+    body.view-pc .card-section {
+      padding: 34px 36px;
+    }
+
+    /* Section 01: Hero */
+    .hero-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF5 100%);
+      border-top: 4px solid var(--fine-amber);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    body.view-pc .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge-primary {
+      display: inline-flex;
+      align-items: center;
+      background: var(--fine-gold-light);
+      color: var(--fine-amber-dark);
+      border: 1px solid rgba(201, 138, 0, 0.28);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .badge-atomy {
+      display: inline-flex;
+      align-items: center;
+      background: var(--fine-leaf-soft);
+      color: var(--fine-leaf);
+      border: 1px solid rgba(46, 125, 50, 0.22);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .hero-title {
+      font-size: 29px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.22;
+      margin-bottom: 8px;
+    }
+
+    body.view-pc .hero-title {
+      font-size: 36px;
+    }
+
+    .hero-headline {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--fine-amber-dark);
+      margin-bottom: 12px;
+      line-height: 1.45;
+    }
+
+    .hero-intro {
+      font-size: 15.5px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    /* Image Frame Rules: uncropped, contain, max-height 360px */
+    .product-img-frame {
+      width: 100%;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 220px;
+      position: relative;
+    }
+
+    .product-img-frame img {
+      width: 100%;
+      height: auto;
+      max-height: 360px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .img-placeholder {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px 16px;
+      width: 100%;
+      min-height: 210px;
+      background: linear-gradient(135deg, #F8FAFC 0%, #F1F5F9 100%);
+      border: 1.5px dashed #CBD5E1;
+      border-radius: var(--radius-sm);
+      color: #475569;
+    }
+
+    .img-placeholder.visible {
+      display: flex;
+    }
+
+    .img-placeholder-tag {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--atomy-blue);
+      background: #E0F2FE;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .img-placeholder-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .img-placeholder-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Pricing & Composition Box */
+    .price-box {
+      background: var(--fine-gold-light);
+      border: 1px solid rgba(201, 138, 0, 0.35);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .price-main-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(201, 138, 0, 0.24);
+      margin-bottom: 10px;
+    }
+
+    .price-label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #7C5200;
+    }
+
+    .price-value-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .price-usd {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--fine-amber-dark);
+    }
+
+    .price-pv {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--atomy-blue);
+      background: #FFFFFF;
+      border: 1px solid rgba(0, 74, 153, 0.2);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .set-options-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .set-option-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .set-option-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(201, 138, 0, 0.2);
+      gap: 8px;
+    }
+
+    .set-option-item strong {
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    .price-footnote {
+      margin-top: 8px;
+      font-size: 12px;
+      color: #6B7280;
+      line-height: 1.45;
+    }
+
+    /* CTA Buttons */
+    .cta-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 400px) {
+      .cta-stack {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      font-size: 15.5px;
+      font-weight: 800;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      min-height: 50px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-cta:active {
+      transform: scale(0.98);
+    }
+
+    .btn-buy {
+      background: linear-gradient(135deg, var(--fine-amber) 0%, var(--fine-amber-dark) 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(154, 103, 0, 0.25);
+    }
+
+    .btn-buy:hover {
+      box-shadow: 0 8px 20px rgba(154, 103, 0, 0.34);
+    }
+
+    .btn-signup {
+      background: linear-gradient(135deg, var(--atomy-blue) 0%, #003570 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(0, 74, 153, 0.22);
+    }
+
+    .btn-signup:hover {
+      box-shadow: 0 8px 20px rgba(0, 74, 153, 0.32);
+    }
+
+    .btn-cta.is-disabled {
+      background: #CBD5E1 !important;
+      color: #64748B !important;
+      box-shadow: none !important;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    .link-notice {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      color: #475569;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .link-notice.visible {
+      display: block;
+    }
+
+    /* Section Headings */
+    .sec-eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--atomy-teal);
+      margin-bottom: 4px;
+    }
+
+    .sec-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    body.view-pc .sec-title {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    /* Section 02: Recommended For */
+    .rec-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    body.view-pc .rec-list {
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .rec-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: #F8FAFC;
+      border: 1px solid #E6ECF4;
+      border-radius: var(--radius-md);
+      padding: 13px 14px;
+    }
+
+    .rec-check {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--fine-leaf);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .rec-text {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    /* Section 03: Key Features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    body.view-pc .features-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .feature-card {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .point-pill {
+      display: inline-block;
+      align-self: flex-start;
+      background: linear-gradient(135deg, var(--fine-amber), var(--fine-leaf));
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .feature-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+
+    .feature-desc {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    /* Section 04: Product Details */
+    .specs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+
+    .specs-table tr {
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .specs-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .specs-table th {
+      width: 34%;
+      text-align: left;
+      padding: 12px 10px 12px 0;
+      color: var(--atomy-blue);
+      font-weight: 700;
+      vertical-align: top;
+    }
+
+    .specs-table td {
+      padding: 12px 0;
+      color: var(--text-main);
+      vertical-align: top;
+    }
+
+    /* Section 05: How to Use */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    body.view-pc .steps-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .step-box {
+      background: #F4F9FD;
+      border: 1px solid #D8EAF8;
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--atomy-blue);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .step-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .step-desc {
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    /* Section 06: FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: #F8FAFC;
+      border: none;
+      text-align: left;
+      padding: 15px 16px;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      min-height: 52px;
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #E2E8F0;
+      color: var(--atomy-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--atomy-blue);
+      color: #FFFFFF;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 14px 16px 16px;
+      font-size: 15px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-light);
+      background: #FFFFFF;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* Section 07: Global Support */
+    .support-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F4F9FD 100%);
+      border-top: 4px solid var(--atomy-blue);
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    body.view-pc .support-grid {
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: stretch;
+      gap: 28px;
+    }
+
+    .leader-box {
+      background: #FFFFFF;
+      border: 1px solid #D9E6F2;
+      border-radius: var(--radius-md);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Strict 4-line block layout for Leader Card */
+    .leader-identity {
+      border-left: 4px solid var(--atomy-sky);
+      padding-left: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .leader-line-center {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--atomy-teal);
+    }
+
+    .leader-line-name {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .leader-line-brand {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--atomy-blue);
+      margin-top: 2px;
+    }
+
+    .leader-line-slogan {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--fine-amber-dark);
+    }
+
+    .messenger-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .messenger-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #F8FAFC;
+      border: 1px solid var(--border-light);
+      padding: 10px 12px;
+      border-radius: 10px;
+      flex-wrap: wrap;
+    }
+
+    .messenger-info {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .messenger-info span {
+      color: var(--atomy-blue);
+      font-weight: 800;
+    }
+
+    .btn-mini {
+      border: 1px solid var(--atomy-blue);
+      background: #FFFFFF;
+      color: var(--atomy-blue);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      min-height: 36px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-mini:hover {
+      background: var(--atomy-blue);
+      color: #FFFFFF;
+    }
+
+    .btn-share-url {
+      width: 100%;
+      background: var(--atomy-teal);
+      color: #FFFFFF;
+      border: none;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 12px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      min-height: 46px;
+    }
+
+    .copy-feedback {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--atomy-teal);
+      min-height: 20px;
+      text-align: center;
+    }
+
+    /* QR Code Card */
+    .qr-card {
+      background: #FFFFFF;
+      border: 1px solid #D9E6F2;
+      border-radius: var(--radius-md);
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .qr-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--atomy-blue);
+    }
+
+    .qr-canvas-box {
+      background: #FFFFFF;
+      padding: 14px;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    #qrCanvas {
+      width: 220px;
+      height: 220px;
+      max-width: 100%;
+      display: block;
+    }
+
+    .qr-fallback-msg {
+      display: none;
+      padding: 24px 14px;
+      font-size: 14px;
+      color: var(--text-muted);
+      background: #F8FAFC;
+      border-radius: 10px;
+      border: 1px dashed #CBD5E1;
+      max-width: 260px;
+    }
+
+    .qr-subtitle {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    /* Section 08: Disclaimer */
+    .disclaimer-card {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      padding: 18px 20px;
+    }
+
+    .disclaimer-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #475569;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .disclaimer-text {
+      font-size: 13px;
+      color: #64748B;
+      line-height: 1.55;
+    }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      padding: 10px 14px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .footer-motto {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--atomy-blue);
+      letter-spacing: 0.02em;
+    }
+
+    .footer-sub {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    /* Worker-Only Admin Panel (?admin=1 ONLY) */
+    .admin-panel {
+      display: none;
+      margin-top: 22px;
+      background: #0F172A;
+      color: #F8FAFC;
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      border: 2px solid var(--atomy-sky);
+      box-shadow: var(--shadow-md);
+    }
+
+    .admin-panel.open {
+      display: block;
+    }
+
+    .admin-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #334155;
+    }
+
+    .admin-header h2 {
+      font-size: 17px;
+      font-weight: 800;
+      color: #38BDF8;
+    }
+
+    .admin-field {
+      margin-bottom: 14px;
+    }
+
+    .admin-field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #E2E8F0;
+      margin-bottom: 6px;
+    }
+
+    .admin-field input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid #475569;
+      background: #1E293B;
+      color: #FFFFFF;
+      font-size: 14px;
+    }
+
+    .admin-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    body.view-pc .admin-actions {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .btn-admin {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: none;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 44px;
+    }
+
+    .btn-admin-apply {
+      background: #0284C7;
+      color: #FFFFFF;
+    }
+
+    .btn-admin-test {
+      background: #334155;
+      color: #F8FAFC;
+    }
+
+    .btn-admin-export {
+      background: #16A34A;
+      color: #FFFFFF;
+      grid-column: 1 / -1;
+    }
+
+    .admin-status {
+      margin-top: 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FDE047;
+      min-height: 20px;
+    }
+  </style>
+</head>
+<body class="view-mobile">
+  <div class="page-shell">
+    <!-- Top Sticky Bar -->
+    <header class="top-bar">
+      <div class="top-bar-inner">
+        <div class="brand-mini">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>ATOMY USA</span>
+        </div>
+        <div class="controls-group">
+          <div class="seg-group" role="group" aria-label="Language Selector">
+            <button type="button" class="seg-btn lang-btn active" data-lang-btn="en" onclick="setLang('en')">EN</button>
+            <button type="button" class="seg-btn lang-btn" data-lang-btn="es" onclick="setLang('es')">ES</button>
+            <button type="button" class="seg-btn lang-btn" data-lang-btn="ko" onclick="setLang('ko')">KO</button>
+          </div>
+          <div class="seg-group" role="group" aria-label="View Mode Selector">
+            <button type="button" class="seg-btn view-btn active" data-view-btn="mobile" data-i18n="viewMobile" onclick="setViewMode('mobile')">Mobile</button>
+            <button type="button" class="seg-btn view-btn" data-view-btn="pc" data-i18n="viewPc" onclick="setViewMode('pc')">PC</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="content-wrap">
+      <!-- SECTION 01: HERO -->
+      <section class="card-section hero-card" aria-labelledby="heroTitle">
+        <div class="hero-grid">
+          <div>
+            <div class="badge-row">
+              <span class="badge-primary" data-i18n="heroBadge">Dietary Supplement · Digestive Enzymes</span>
+              <span class="badge-atomy" data-i18n="heroOriginBadge">30% Freeze-Dried Pineapple</span>
+            </div>
+            <h1 id="heroTitle" class="hero-title" data-i18n="heroTitle">Atomy Finezyme (Renewal)</h1>
+            <p class="hero-headline" data-i18n="heroHeadline">Delicious Plant-Based Enzymes with 3 Vitamin B Coenzymes for a Lighter, More Comfortable Day</p>
+            <p class="hero-intro" data-i18n="heroIntro">Formulated with 5 plant-based digestive enzymes, 3 energy-metabolism coenzymes (Vitamins B1, B5, and B7), and 30% freeze-dried pineapple powder, Atomy Finezyme (Renewal) melts smoothly in your mouth to support comfortable daily digestion anytime, anywhere.</p>
+
+            <div class="price-box">
+              <div class="price-main-row">
+                <span class="price-label" data-i18n="priceLabel">US Member Price (30 Packets)</span>
+                <div class="price-value-wrap">
+                  <span class="price-usd">$19.00 USD</span>
+                  <span class="price-pv">10,000 PV</span>
+                </div>
+              </div>
+              <div class="set-options-title" data-i18n="setOptionsTitle">Package Composition &amp; Value</div>
+              <ul class="set-option-list">
+                <li class="set-option-item">
+                  <span data-i18n="optSingle">1 Box (2 g × 30 Packets / 60 g)</span>
+                  <strong>$19.00 · 10,000 PV</strong>
+                </li>
+                <li class="set-option-item">
+                  <span data-i18n="optDailyCost">30-Day Supply (1 Packet Daily)</span>
+                  <strong data-i18n="optDailyCostVal">~$0.63 / Packet</strong>
+                </li>
+              </ul>
+              <p class="price-footnote" data-i18n="priceFootnote">* Official Atomy USA member pricing before applicable state sales tax. PV and coupon promotions may vary at checkout.</p>
+            </div>
+
+            <div class="cta-stack">
+              <a href="https://atomy.page/VMae04g5" class="btn-cta btn-buy js-buy-link" data-i18n="btnBuy" target="_blank" rel="noopener noreferrer">Buy Now</a>
+              <a href="https://us.atomy.com/gate/join/easyreg/v2/49931562" class="btn-cta btn-signup js-signup-link" data-i18n="btnSignup" target="_blank" rel="noopener noreferrer">Free Sign-Up</a>
+            </div>
+            <div id="heroLinkNotice" class="link-notice" data-i18n="linkPendingNotice">Official purchase and sign-up links are being updated. Please contact the center below for direct assistance.</div>
+          </div>
+
+          <div class="product-img-frame">
+            <img src="img1.jpg" alt="Atomy Finezyme (Renewal) 30 Packets Box" onerror="handleImgError(this, 'ph1')">
+            <div id="ph1" class="img-placeholder">
+              <span class="img-placeholder-tag">img1.jpg</span>
+              <div class="img-placeholder-title" data-i18n="ph1Title">Main Product Image</div>
+              <div class="img-placeholder-sub" data-i18n="phSub">Place image file in the Finezyme product folder</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02: RECOMMENDED FOR -->
+      <section class="card-section" aria-labelledby="recTitle">
+        <div class="sec-eyebrow" data-i18n="recEyebrow">WHO IT IS FOR</div>
+        <h2 id="recTitle" class="sec-title" data-i18n="recTitle">Recommended For</h2>
+        <ul class="rec-list">
+          <li class="rec-item">
+            <span class="rec-check" aria-hidden="true">✓</span>
+            <span class="rec-text" data-i18n="rec1">People who frequently enjoy instant, processed, or rich meals</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check" aria-hidden="true">✓</span>
+            <span class="rec-text" data-i18n="rec2">Those who often overeat or attend frequent business dinners and gatherings</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check" aria-hidden="true">✓</span>
+            <span class="rec-text" data-i18n="rec3">Individuals looking to support natural digestion and post-meal comfort</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check" aria-hidden="true">✓</span>
+            <span class="rec-text" data-i18n="rec4">Busy professionals and students wanting pocket-sized enzyme packets</span>
+          </li>
+          <li class="rec-item">
+            <span class="rec-check" aria-hidden="true">✓</span>
+            <span class="rec-text" data-i18n="rec5">Anyone seeking a refreshing pineapple-flavored enzyme supplement that melts easily</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- SECTION 03: KEY FEATURES -->
+      <section class="card-section" aria-labelledby="featTitle">
+        <div class="sec-eyebrow" data-i18n="featEyebrow">CORE STRENGTHS</div>
+        <h2 id="featTitle" class="sec-title" data-i18n="featTitle">Key Features</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="point-pill">POINT 01</span>
+            <h3 class="feature-title" data-i18n="f1Title">5 Plant-Based Digestive Enzymes</h3>
+            <p class="feature-desc" data-i18n="f1Desc">Upgraded formula featuring α-amylase (carbohydrates), protease (protein), lipase (fat), cellulase (dietary fiber), and lactase (lactose) with guaranteed enzyme activity.</p>
+            <div class="product-img-frame">
+              <img src="img2.jpg" alt="POINT 01 5 Plant-Based Digestive Enzymes" onerror="handleImgError(this, 'ph2')">
+              <div id="ph2" class="img-placeholder">
+                <span class="img-placeholder-tag">img2.jpg</span>
+                <div class="img-placeholder-title" data-i18n="ph2Title">POINT 01 Visual</div>
+                <div class="img-placeholder-sub" data-i18n="phSub">Place image file in the Finezyme product folder</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="point-pill">POINT 02</span>
+            <h3 class="feature-title" data-i18n="f2Title">3 Vitamin B Coenzymes for Synergy</h3>
+            <p class="feature-desc" data-i18n="f2Desc">Enriched with three essential B-vitamin coenzymes—Vitamin B1 (Thiamine), Vitamin B5 (Pantothenic Acid), and Vitamin B7 (Biotin)—to optimize enzyme activity and energy metabolism.</p>
+            <div class="product-img-frame">
+              <img src="img3.jpg" alt="POINT 02 Three Vitamin B Coenzymes" onerror="handleImgError(this, 'ph3')">
+              <div id="ph3" class="img-placeholder">
+                <span class="img-placeholder-tag">img3.jpg</span>
+                <div class="img-placeholder-title" data-i18n="ph3Title">POINT 02 Visual</div>
+                <div class="img-placeholder-sub" data-i18n="phSub">Place image file in the Finezyme product folder</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="point-pill">POINT 03</span>
+            <h3 class="feature-title" data-i18n="f3Title">30% Freeze-Dried Pineapple Powder</h3>
+            <p class="feature-desc" data-i18n="f3Desc">Crafted with 30% freeze-dried Thailand pineapple powder for a bright, natural tropical taste in an easy-cut powder stick that gently melts in the mouth.</p>
+            <div class="product-img-frame">
+              <img src="img4.jpg" alt="POINT 03 Freeze-Dried Pineapple Powder Stick" onerror="handleImgError(this, 'ph4')">
+              <div id="ph4" class="img-placeholder">
+                <span class="img-placeholder-tag">img4.jpg</span>
+                <div class="img-placeholder-title" data-i18n="ph4Title">POINT 03 Visual</div>
+                <div class="img-placeholder-sub" data-i18n="phSub">Place image file in the Finezyme product folder</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 04: PRODUCT DETAILS -->
+      <section class="card-section" aria-labelledby="detailTitle">
+        <div class="sec-eyebrow" data-i18n="detailEyebrow">SPECIFICATIONS</div>
+        <h2 id="detailTitle" class="sec-title" data-i18n="detailTitle">Product Details</h2>
+        <table class="specs-table">
+          <tbody>
+            <tr>
+              <th data-i18n="specNameLabel">Product Name</th>
+              <td data-i18n="specNameVal">Atomy Finezyme (Renewal) — Dietary Supplement</td>
+            </tr>
+            <tr>
+              <th data-i18n="specNetLabel">Net Weight &amp; Quantity</th>
+              <td data-i18n="specNetVal">2.12 oz. (60 g) — 30 Packets × 0.07 oz. (2 g)</td>
+            </tr>
+            <tr>
+              <th data-i18n="specIngLabel">Key Ingredients</th>
+              <td data-i18n="specIngVal">Powdered Blend of Enzyme &amp; Faba Bean Extract 66 mg (Aspergillus oryzae enzyme, Faba bean Seed Extract), Enzyme Blend 3.3 mg (α-amylase, Lactase, Cellulase, Protease, Lipase), Powdered Pineapple Fruit Extract (30% Freeze-Dried Pineapple Powder), Vitamin B1 (Thiamine), Vitamin B5 (Pantothenic Acid), Vitamin B7 (Biotin)</td>
+            </tr>
+            <tr>
+              <th data-i18n="specUseLabel">Suggested Use</th>
+              <td data-i18n="specUseVal">Consume 1 packet (2 g) daily as is or mixed with water or another cool/lukewarm beverage</td>
+            </tr>
+            <tr>
+              <th data-i18n="specMfgLabel">Distributor</th>
+              <td data-i18n="specMfgVal">Distributed by Atomy America Inc. (33801 1st Way S #301, Federal Way, WA 98003)</td>
+            </tr>
+            <tr>
+              <th data-i18n="specStoreLabel">Storage &amp; Precautions</th>
+              <td data-i18n="specStoreVal">Store in a cool, dry place away from direct sunlight, high temperatures, and humidity to prevent freeze-dried pineapple powder from clumping. Dark specks in the powder are natural pineapple fibers. Excessive intake may have a laxative effect.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- SECTION 05: HOW TO USE -->
+      <section class="card-section" aria-labelledby="howTitle">
+        <div class="sec-eyebrow" data-i18n="howEyebrow">DAILY ROUTINE</div>
+        <h2 id="howTitle" class="sec-title" data-i18n="howTitle">How to Use</h2>
+        <div class="steps-grid">
+          <div class="step-box">
+            <div class="step-num">1</div>
+            <div class="step-title" data-i18n="step1Title">Tear Easy-Cut Stick</div>
+            <p class="step-desc" data-i18n="step1Desc">Open one 2 g packet along the perforated Easy-Cut line anytime after a meal or on the go.</p>
+          </div>
+          <div class="step-box">
+            <div class="step-num">2</div>
+            <div class="step-title" data-i18n="step2Title">Enjoy Directly or With Water</div>
+            <p class="step-desc" data-i18n="step2Desc">Let the fine pineapple powder melt gently in your mouth, or stir it into cool or lukewarm water (avoid hot water to preserve enzyme activity).</p>
+          </div>
+          <div class="step-box">
+            <div class="step-num">3</div>
+            <div class="step-title" data-i18n="step3Title">1 Packet a Day for 30 Days</div>
+            <p class="step-desc" data-i18n="step3Desc">Make 1 packet daily part of your post-meal routine—each box provides a full 30-day supply.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06: FAQ -->
+      <section class="card-section" aria-labelledby="faqTitle">
+        <div class="sec-eyebrow" data-i18n="faqEyebrow">QUESTIONS &amp; ANSWERS</div>
+        <h2 id="faqTitle" class="sec-title" data-i18n="faqTitle">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+              <span data-i18n="faq1Q">What is the official Atomy USA member price and PV?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq1A">On Atomy USA (us.atomy.com), one box of Atomy Finezyme (Renewal) containing 30 packets (2 g each) is $19.00 USD and earns 10,000 PV, before applicable state sales tax.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+              <span data-i18n="faq2Q">How do I become an Atomy member?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq2A">Atomy membership is 100% free with no sign-up fee and no monthly auto-ship commitment. Click the Free Sign-Up button on this page or scan the QR code below to register through Atomy Dream Center.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+              <span data-i18n="faq3Q">Why are there tiny dark specks in the powder, and should I avoid hot water?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq3A">The tiny dark specks are natural dietary fibers from real pineapple flesh and are completely normal. Because enzymes are sensitive to high heat, consume the powder directly or mix with cool/lukewarm water rather than hot water.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+              <span data-i18n="faq4Q">What are the Atomy USA shipping conditions?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" data-i18n="faq4A">For individual orders in the contiguous US states, Atomy USA offers free standard shipping on orders over $120 before tax (APO/FPO/DPO: over $250; AK, HI, PR, GU, AS, VI, MP: over $600). You can combine Finezyme with other Atomy favorites to reach the $120 free-shipping threshold.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 07: GLOBAL SUPPORT -->
+      <section class="card-section support-card" aria-labelledby="supportTitle">
+        <div class="sec-eyebrow" data-i18n="supportEyebrow">PERSONALIZED ASSISTANCE</div>
+        <h2 id="supportTitle" class="sec-title" data-i18n="supportTitle">Global Leadership Contact</h2>
+
+        <div class="support-grid">
+          <div class="leader-box">
+            <div class="leader-identity">
+              <div class="leader-line-center" data-i18n="leaderCenter">Atomy Dream Center</div>
+              <div class="leader-line-name" data-i18n="leaderName">Sang Soo Lee</div>
+              <div class="leader-line-brand" data-i18n="leaderBrand">ATOMY GLOBAL LEADERSHIP</div>
+              <div class="leader-line-slogan" data-i18n="leaderSlogan">Absolute Quality, Absolute Price</div>
+            </div>
+
+            <div class="messenger-list">
+              <div class="messenger-row">
+                <div class="messenger-info">KakaoTalk: <span>blue4world</span></div>
+                <button type="button" class="btn-mini" data-i18n="btnCopyId" onclick="copyText('blue4world', 'KakaoTalk ID')">Copy ID</button>
+              </div>
+              <div class="messenger-row">
+                <div class="messenger-info">WhatsApp: <span>blue4world</span></div>
+                <button type="button" class="btn-mini" data-i18n="btnCopyId" onclick="copyText('blue4world', 'WhatsApp ID')">Copy ID</button>
+              </div>
+            </div>
+
+            <div>
+              <button type="button" class="btn-share-url" data-i18n="btnCopyUrl" onclick="copyCurrentPageUrl()">Copy Current Page URL</button>
+              <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="qr-card">
+            <div class="qr-title" data-i18n="qrTitle">Atomy Free Membership Sign-Up</div>
+            <div id="qrCanvasBox" class="qr-canvas-box" style="display: inline-flex;">
+              <canvas id="qrCanvas" width="220" height="220" aria-label="Atomy Free Membership Sign-Up QR Code"></canvas>
+            </div>
+            <div id="qrFallbackMsg" class="qr-fallback-msg" data-i18n="qrFallback" style="display: none;">Sign-up link is being updated. Please contact us for direct registration.</div>
+            <div class="qr-subtitle" data-i18n="qrSubtitle">Scan QR for Free Membership</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 08: DISCLAIMER -->
+      <section class="card-section disclaimer-card" aria-labelledby="discTitle">
+        <h2 id="discTitle" class="disclaimer-title" data-i18n="discTitle">FDA Dietary Supplement Disclaimer</h2>
+        <p class="disclaimer-text" data-i18n="discText">* These statements have not been evaluated by the Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. Information on this page is provided for general product education based on official Atomy USA specifications.</p>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <div class="cta-stack">
+          <a href="https://atomy.page/VMae04g5" class="btn-cta btn-buy js-buy-link" data-i18n="btnBuy" target="_blank" rel="noopener noreferrer">Buy Now</a>
+          <a href="https://us.atomy.com/gate/join/easyreg/v2/49931562" class="btn-cta btn-signup js-signup-link" data-i18n="btnSignup" target="_blank" rel="noopener noreferrer">Free Sign-Up</a>
+        </div>
+        <div>
+          <div class="footer-motto">MY SUCCESS = YOUR SUCCESS.</div>
+          <div class="footer-sub">ATOMY DREAM CENTER · GLOBAL ATOMY LEADERSHIP</div>
+        </div>
+      </footer>
+
+      <!-- WORKER-ONLY LINK EDITOR (?admin=1 ONLY) -->
+      <aside id="adminPanel" class="admin-panel" aria-label="Worker Link Settings">
+        <div class="admin-header">
+          <h2>Worker Link Editor (`?admin=1`) — Finezyme (Renewal)</h2>
+        </div>
+        <div class="admin-field">
+          <label for="buyUrlInput">A. PRODUCT PURCHASE LINK (제품 구매 링크 — Buy Now URL)</label>
+          <input type="url" id="buyUrlInput" placeholder="https://us.atomy.com/product/A00129">
+        </div>
+        <div class="admin-field">
+          <label for="signupUrlInput">B. FREE MEMBERSHIP REGISTRATION LINK (무료 회원가입 링크 — Free Sign-Up URL)</label>
+          <input type="url" id="signupUrlInput" placeholder="https://us.atomy.com/...">
+        </div>
+        <div class="admin-actions">
+          <button type="button" class="btn-admin btn-admin-apply" onclick="applyAdminPreview()">1. 현재 화면 미리보기 적용 (Preview on Current Screen)</button>
+          <button type="button" class="btn-admin btn-admin-test" onclick="testAdminUrl('buy')">구매 링크 새창 테스트 (Test Purchase Link)</button>
+          <button type="button" class="btn-admin btn-admin-test" onclick="testAdminUrl('signup')">회원가입 링크 새창 테스트 (Test Sign-Up Link)</button>
+          <button type="button" class="btn-admin btn-admin-export" onclick="exportDeployableHtml()">2. 전 세계 배포용 index.html 파일 다운로드 (Export Deployable index.html)</button>
+        </div>
+        <div id="adminStatus" class="admin-status" role="status" aria-live="polite"></div>
+      </aside>
+    </main>
+  </div>
+
+  <script id="appScript">
+    const PRODUCT_ID = "product_finezyme_renewal";
+    const PUBLIC_CONFIG = {
+      buyUrl: "https://atomy.page/VMae04g5",
+      signupUrl: "https://us.atomy.com/gate/join/easyreg/v2/49931562"
+    };
+
+    let currentLang = "en";
+    let currentView = "mobile";
+    let activeBuyUrl = PUBLIC_CONFIG.buyUrl;
+    let activeSignupUrl = PUBLIC_CONFIG.signupUrl;
+
+    const translations = {
+      en: {
+        viewMobile: "Mobile",
+        viewPc: "PC",
+        heroBadge: "Dietary Supplement · Digestive Enzymes",
+        heroOriginBadge: "30% Freeze-Dried Pineapple",
+        heroTitle: "Atomy Finezyme (Renewal)",
+        heroHeadline: "Delicious Plant-Based Enzymes with 3 Vitamin B Coenzymes for a Lighter, More Comfortable Day",
+        heroIntro: "Formulated with 5 plant-based digestive enzymes, 3 energy-metabolism coenzymes (Vitamins B1, B5, and B7), and 30% freeze-dried pineapple powder, Atomy Finezyme (Renewal) melts smoothly in your mouth to support comfortable daily digestion anytime, anywhere.",
+        priceLabel: "US Member Price (30 Packets)",
+        setOptionsTitle: "Package Composition & Value",
+        optSingle: "1 Box (2 g × 30 Packets / 60 g)",
+        optDailyCost: "30-Day Supply (1 Packet Daily)",
+        optDailyCostVal: "~$0.63 / Packet",
+        priceFootnote: "* Official Atomy USA member pricing before applicable state sales tax. PV and coupon promotions may vary at checkout.",
+        btnBuy: "Buy Now",
+        btnSignup: "Free Sign-Up",
+        linkPendingNotice: "Official purchase and sign-up links are being updated. Please contact the center below for direct assistance.",
+        ph1Title: "Main Product Image",
+        ph2Title: "POINT 01 Visual",
+        ph3Title: "POINT 02 Visual",
+        ph4Title: "POINT 03 Visual",
+        phSub: "Place image file in the Finezyme product folder",
+        recEyebrow: "WHO IT IS FOR",
+        recTitle: "Recommended For",
+        rec1: "People who frequently enjoy instant, processed, or rich meals",
+        rec2: "Those who often overeat or attend frequent business dinners and gatherings",
+        rec3: "Individuals looking to support natural digestion and post-meal comfort",
+        rec4: "Busy professionals and students wanting pocket-sized enzyme packets",
+        rec5: "Anyone seeking a refreshing pineapple-flavored enzyme supplement that melts easily",
+        featEyebrow: "CORE STRENGTHS",
+        featTitle: "Key Features",
+        f1Title: "5 Plant-Based Digestive Enzymes",
+        f1Desc: "Upgraded formula featuring α-amylase (carbohydrates), protease (protein), lipase (fat), cellulase (dietary fiber), and lactase (lactose) with guaranteed enzyme activity.",
+        f2Title: "3 Vitamin B Coenzymes for Synergy",
+        f2Desc: "Enriched with three essential B-vitamin coenzymes—Vitamin B1 (Thiamine), Vitamin B5 (Pantothenic Acid), and Vitamin B7 (Biotin)—to optimize enzyme activity and energy metabolism.",
+        f3Title: "30% Freeze-Dried Pineapple Powder",
+        f3Desc: "Crafted with 30% freeze-dried Thailand pineapple powder for a bright, natural tropical taste in an easy-cut powder stick that gently melts in the mouth.",
+        detailEyebrow: "SPECIFICATIONS",
+        detailTitle: "Product Details",
+        specNameLabel: "Product Name",
+        specNameVal: "Atomy Finezyme (Renewal) — Dietary Supplement",
+        specNetLabel: "Net Weight & Quantity",
+        specNetVal: "2.12 oz. (60 g) — 30 Packets × 0.07 oz. (2 g)",
+        specIngLabel: "Key Ingredients",
+        specIngVal: "Powdered Blend of Enzyme & Faba Bean Extract 66 mg (Aspergillus oryzae enzyme, Faba bean Seed Extract), Enzyme Blend 3.3 mg (α-amylase, Lactase, Cellulase, Protease, Lipase), Powdered Pineapple Fruit Extract (30% Freeze-Dried Pineapple Powder), Vitamin B1 (Thiamine), Vitamin B5 (Pantothenic Acid), Vitamin B7 (Biotin)",
+        specUseLabel: "Suggested Use",
+        specUseVal: "Consume 1 packet (2 g) daily as is or mixed with water or another cool/lukewarm beverage",
+        specMfgLabel: "Distributor",
+        specMfgVal: "Distributed by Atomy America Inc. (33801 1st Way S #301, Federal Way, WA 98003)",
+        specStoreLabel: "Storage & Precautions",
+        specStoreVal: "Store in a cool, dry place away from direct sunlight, high temperatures, and humidity to prevent freeze-dried pineapple powder from clumping. Dark specks in the powder are natural pineapple fibers. Excessive intake may have a laxative effect.",
+        howEyebrow: "DAILY ROUTINE",
+        howTitle: "How to Use",
+        step1Title: "Tear Easy-Cut Stick",
+        step1Desc: "Open one 2 g packet along the perforated Easy-Cut line anytime after a meal or on the go.",
+        step2Title: "Enjoy Directly or With Water",
+        step2Desc: "Let the fine pineapple powder melt gently in your mouth, or stir it into cool or lukewarm water (avoid hot water to preserve enzyme activity).",
+        step3Title: "1 Packet a Day for 30 Days",
+        step3Desc: "Make 1 packet daily part of your post-meal routine—each box provides a full 30-day supply.",
+        faqEyebrow: "QUESTIONS & ANSWERS",
+        faqTitle: "Frequently Asked Questions",
+        faq1Q: "What is the official Atomy USA member price and PV?",
+        faq1A: "On Atomy USA (us.atomy.com), one box of Atomy Finezyme (Renewal) containing 30 packets (2 g each) is $19.00 USD and earns 10,000 PV, before applicable state sales tax.",
+        faq2Q: "How do I become an Atomy member?",
+        faq2A: "Atomy membership is 100% free with no sign-up fee and no monthly auto-ship commitment. Click the Free Sign-Up button on this page or scan the QR code below to register through Atomy Dream Center.",
+        faq3Q: "Why are there tiny dark specks in the powder, and should I avoid hot water?",
+        faq3A: "The tiny dark specks are natural dietary fibers from real pineapple flesh and are completely normal. Because enzymes are sensitive to high heat, consume the powder directly or mix with cool/lukewarm water rather than hot water.",
+        faq4Q: "What are the Atomy USA shipping conditions?",
+        faq4A: "For individual orders in the contiguous US states, Atomy USA offers free standard shipping on orders over $120 before tax (APO/FPO/DPO: over $250; AK, HI, PR, GU, AS, VI, MP: over $600). You can combine Finezyme with other Atomy favorites to reach the $120 free-shipping threshold.",
+        supportEyebrow: "PERSONALIZED ASSISTANCE",
+        supportTitle: "Global Leadership Contact",
+        leaderCenter: "Atomy Dream Center",
+        leaderName: "Sang Soo Lee",
+        leaderBrand: "ATOMY GLOBAL LEADERSHIP",
+        leaderSlogan: "Absolute Quality, Absolute Price",
+        btnCopyId: "Copy ID",
+        btnCopyUrl: "Copy Current Page URL",
+        qrTitle: "Atomy Free Membership Sign-Up",
+        qrSubtitle: "Scan QR for Free Membership",
+        qrFallback: "Sign-up link is being updated. Please contact us for direct registration.",
+        discTitle: "FDA Dietary Supplement Disclaimer",
+        discText: "* These statements have not been evaluated by the Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. Information on this page is provided for general product education based on official Atomy USA specifications.",
+        msgUrlCopied: "Page URL Copied!",
+        msgLocalFile: "This is a local file address. Deploy the page online to share a public URL.",
+        msgIdCopied: "Copied ID: blue4world"
+      },
+      es: {
+        viewMobile: "Móvil",
+        viewPc: "PC",
+        heroBadge: "Suplemento Dietético · Enzimas Digestivas",
+        heroOriginBadge: "30% Piña Liofilizada",
+        heroTitle: "Atomy Finezyme (Renovación)",
+        heroHeadline: "Deliciosas Enzimas Vegetales con 3 Coenzimas de Vitamina B para un Día Más Ligero y Cómodo",
+        heroIntro: "Formulado con 5 enzimas digestivas de origen vegetal, 3 coenzimas del metabolismo energético (Vitaminas B1, B5 y B7) y un 30% de piña liofilizada en polvo, Atomy Finezyme (Renewal) se disuelve suavemente en la boca para apoyar una digestión cómoda en cualquier momento y lugar.",
+        priceLabel: "Precio Miembro EE. UU. (30 Sobres)",
+        setOptionsTitle: "Composición y Valor del Paquete",
+        optSingle: "1 Caja (2 g × 30 Sobres / 60 g)",
+        optDailyCost: "Suministro de 30 Días (1 Sobre Diario)",
+        optDailyCostVal: "~$0.63 / Sobre",
+        priceFootnote: "* Precio oficial para miembros de Atomy USA antes de impuestos estatales aplicables. Los PV y promociones pueden variar al finalizar la compra.",
+        btnBuy: "Comprar Ahora",
+        btnSignup: "Registro Gratis",
+        linkPendingNotice: "Los enlaces oficiales de compra y registro se están actualizando. Comuníquese con nuestro centro abajo para recibir ayuda directa.",
+        ph1Title: "Imagen Principal del Producto",
+        ph2Title: "Imagen POINT 01",
+        ph3Title: "Imagen POINT 02",
+        ph4Title: "Imagen POINT 03",
+        phSub: "Coloque el archivo de imagen en la carpeta Finezyme",
+        recEyebrow: "PARA QUIÉN ES IDEAL",
+        recTitle: "Recomendado Para",
+        rec1: "Personas que consumen con frecuencia comidas rápidas, procesadas o pesadas",
+        rec2: "Quienes suelen comer en exceso o asisten a cenas y reuniones de negocios",
+        rec3: "Personas que buscan apoyar la digestión natural y la comodidad después de comer",
+        rec4: "Profesionales y estudiantes ocupados que desean sobres portátiles de enzimas",
+        rec5: "Quienes buscan un suplemento de enzimas con refrescante sabor a piña que se derrite en la boca",
+        featEyebrow: "FORTALEZAS CLAVE",
+        featTitle: "Características Principales",
+        f1Title: "5 Enzimas Digestivas de Origen Vegetal",
+        f1Desc: "Fórmula renovada con α-amilasa (carbohidratos), proteasa (proteínas), lipasa (grasas), celulasa (fibra dietética) y lactasa (lactosa) con actividad enzimática garantizada.",
+        f2Title: "3 Coenzimas de Vitamina B para Mayor Sinergia",
+        f2Desc: "Enriquecido con tres coenzimas esenciales del complejo B —Vitamina B1 (Tiamina), Vitamina B5 (Ácido Pantoténico) y Vitamina B7 (Biotina)— para optimizar la actividad enzimática.",
+        f3Title: "30% Piña Liofilizada en Polvo",
+        f3Desc: "Elaborado con 30% de polvo de piña liofilizada seleccionada de Tailandia para un sabor tropical natural en sobres Easy-Cut que se disuelven suavemente en la boca.",
+        detailEyebrow: "ESPECIFICACIONES",
+        detailTitle: "Detalles del Producto",
+        specNameLabel: "Nombre del Producto",
+        specNameVal: "Atomy Finezyme (Renewal) — Suplemento Dietético",
+        specNetLabel: "Peso Neto y Cantidad",
+        specNetVal: "2.12 oz. (60 g) — 30 Sobres × 0.07 oz. (2 g)",
+        specIngLabel: "Ingredientes Principales",
+        specIngVal: "Mezcla en Polvo de Enzimas y Extracto de Haba 66 mg (enzima Aspergillus oryzae, extracto de semilla de haba), Mezcla de Enzimas 3.3 mg (α-amilasa, Lactasa, Celulasa, Proteasa, Lipasa), Extracto de Piña en Polvo (30% Piña Liofilizada), Vitamina B1, Vitamina B5 y Vitamina B7",
+        specUseLabel: "Uso Sugerido",
+        specUseVal: "Consumir 1 sobre (2 g) al día directamente o mezclado con agua o una bebida fría/tibia",
+        specMfgLabel: "Distribuidor",
+        specMfgVal: "Distribuido por Atomy America Inc. (33801 1st Way S #301, Federal Way, WA 98003)",
+        specStoreLabel: "Almacenamiento y Precauciones",
+        specStoreVal: "Conservar en un lugar fresco y seco, lejos de la luz solar directa, altas temperaturas y humedad para evitar que la piña liofilizada se compacte. Los puntos oscuros son fibras naturales de la piña. El consumo excesivo puede tener efecto laxante.",
+        howEyebrow: "RUTINA DIARIA",
+        howTitle: "Modo de Uso",
+        step1Title: "Abra el Sobre Easy-Cut",
+        step1Desc: "Abra un sobre de 2 g por la línea perforada Easy-Cut en cualquier momento después de comer o fuera de casa.",
+        step2Title: "Tome Directamente o con Agua",
+        step2Desc: "Deje que el fino polvo de piña se disuelva en su boca o mézclelo con agua fría o tibia (evite agua caliente para proteger las enzimas).",
+        step3Title: "1 Sobre al Día Durante 30 Días",
+        step3Desc: "Incorpore 1 sobre diario después de las comidas; cada caja rinde para un mes completo.",
+        faqEyebrow: "PREGUNTAS FRECUENTES",
+        faqTitle: "Preguntas y Respuestas",
+        faq1Q: "¿Cuál es el precio oficial para miembros y los PV en Atomy USA?",
+        faq1A: "En Atomy USA (us.atomy.com), una caja de Atomy Finezyme (Renewal) con 30 sobres (2 g cada uno) cuesta $19.00 USD y otorga 10,000 PV, antes de impuestos estatales.",
+        faq2Q: "¿Cómo me registro como miembro de Atomy?",
+        faq2A: "La membresía de Atomy es 100% gratuita, sin cuota de inscripción ni compras mensuales obligatorias. Haga clic en Registro Gratis en esta página o escanee el código QR abajo para registrarse a través de Atomy Dream Center.",
+        faq3Q: "¿Por qué se ven pequeños puntos oscuros en el polvo y debo evitar el agua caliente?",
+        faq3A: "Los pequeños puntos oscuros son fibras dietéticas naturales de la pulpa de piña y son completamente normales. Dado que las enzimas son sensibles al calor intenso, tómelo directamente o con agua fría o tibia.",
+        faq4Q: "¿Cuáles son las condiciones de envío en Atomy USA?",
+        faq4A: "Para pedidos individuales en los estados contiguos de EE. UU., Atomy USA ofrece envío estándar gratis en pedidos superiores a $120 antes de impuestos (APO/FPO/DPO: más de $250; AK, HI, PR, GU, AS, VI, MP: más de $600). Puede combinar Finezyme con otros productos Atomy para alcanzar los $120.",
+        supportEyebrow: "ASISTENCIA PERSONALIZADA",
+        supportTitle: "Contacto de Liderazgo Global",
+        leaderCenter: "Atomy Dream Center",
+        leaderName: "Sang Soo Lee",
+        leaderBrand: "ATOMY GLOBAL LEADERSHIP",
+        leaderSlogan: "Calidad Absoluta, Precio Absoluto",
+        btnCopyId: "Copiar ID",
+        btnCopyUrl: "Copiar URL de Esta Página",
+        qrTitle: "Registro Gratuito de Membresía Atomy",
+        qrSubtitle: "Escanee el QR para Membresía Gratis",
+        qrFallback: "El enlace de registro se está actualizando. Contáctenos para registro directo.",
+        discTitle: "Aviso de Suplemento Dietético de la FDA",
+        discText: "* Estas declaraciones no han sido evaluadas por la Administración de Alimentos y Medicamentos (FDA). Este producto no está destinado a diagnosticar, tratar, curar ni prevenir ninguna enfermedad. La información se presenta con fines educativos según las especificaciones oficiales de Atomy USA.",
+        msgUrlCopied: "Page URL Copied!",
+        msgLocalFile: "This is a local file address. Deploy the page online to share a public URL.",
+        msgIdCopied: "ID copiado: blue4world"
+      },
+      ko: {
+        viewMobile: "모바일",
+        viewPc: "PC",
+        heroBadge: "건강기능식품 · 식물성 발효 효소",
+        heroOriginBadge: "동결건조 파인애플 30% 함유",
+        heroTitle: "애터미 파인자임 (리뉴얼)",
+        heroHeadline: "5종 식물성 효소와 3종 비타민 B 조효소로 가볍고 편안한 하루를 채우는 맛있는 효소",
+        heroIntro: "탄수화물·단백질·지방·식이섬유·유당을 분해하는 5종 식물성 효소와 에너지 대사를 돕는 3종 조효소(비타민 B1·B5·B7), 그리고 상큼한 동결건조 파인애플 분말 30%를 담아 입안에서 부드럽게 녹는 스틱형 효소 건강기능식품입니다.",
+        priceLabel: "미국 회원가 (30포 1박스 기준)",
+        setOptionsTitle: "구성 및 가성비 안내",
+        optSingle: "1박스 (2 g × 30포 / 총 60 g)",
+        optDailyCost: "30일분 (1일 1포 섭취 기준)",
+        optDailyCostVal: "1포당 약 $0.63",
+        priceFootnote: "* 애터미 미국 공식몰(us.atomy.com) 회원가 기준이며 주별 세금(Sales Tax)은 별도입니다. 결제 시 쿠폰 적용 여부에 따라 가격 및 PV가 달라질 수 있습니다.",
+        btnBuy: "제품 구매하기",
+        btnSignup: "무료 회원가입",
+        linkPendingNotice: "공식 구매 및 회원가입 링크가 업데이트 중입니다. 아래 연락처로 문의해 주시면 신속히 안내해 드립니다.",
+        ph1Title: "대표 제품 이미지",
+        ph2Title: "POINT 01 이미지",
+        ph3Title: "POINT 02 이미지",
+        ph4Title: "POINT 03 이미지",
+        phSub: "Finezyme 폴더에 이미지 파일을 넣어주세요",
+        recEyebrow: "RECOMMENDED FOR",
+        recTitle: "이런 분들께 추천합니다",
+        rec1: "평소 인스턴트 음식, 기름진 식사, 밀가루 음식을 자주 드시는 분",
+        rec2: "잦은 회식이나 과식으로 식후 속을 가볍고 편안하게 관리하고 싶은 분",
+        rec3: "불규칙한 식습관 속에서 원활한 소화와 영양 대사를 챙기고 싶은 분",
+        rec4: "언제 어디서나 물 없이도 간편하게 섭취할 수 있는 휴대용 효소를 찾는 분",
+        rec5: "텁텁하지 않고 상큼한 파인애플 맛의 맛있는 효소를 원하시는 분",
+        featEyebrow: "CORE STRENGTHS",
+        featTitle: "핵심 특장점",
+        f1Title: "5종 식물성 소화 효소 배합",
+        f1Desc: "탄수화물(α-아밀라아제), 단백질(프로테아제), 지방(리파아제), 식이섬유(셀룰라아제), 유당(락타아제) 분해를 돕는 5가지 핵심 효소와 역가수치를 보장합니다.",
+        f2Title: "효소 활성을 높이는 3종 비타민 B 조효소",
+        f2Desc: "체내 에너지 대사와 효소 작용을 돕는 비타민 B1(티아민), 비타민 B5(판토텐산), 비타민 B7(비오틴) 3가지 조효소를 부원료로 함께 담았습니다.",
+        f3Title: "동결건조 파인애플 분말 30% 함유",
+        f3Desc: "태국산 파인애플을 동결건조한 분말 30%를 함유해 입안에서 부드럽게 녹으며, 이지컷(Easy-Cut) 스틱 포장으로 언제 어디서나 간편합니다.",
+        detailEyebrow: "SPECIFICATIONS",
+        detailTitle: "제품 상세 정보",
+        specNameLabel: "제품명",
+        specNameVal: "애터미 파인자임 리뉴얼 (Atomy Finezyme Renewal · 건강기능식품)",
+        specNetLabel: "내용량",
+        specNetVal: "60 g (2.12 oz.) — 2 g × 30포",
+        specIngLabel: "주요 원료",
+        specIngVal: "효소·잠두추출물 혼합분말 66 mg (황국균 발효효소, 잠두씨추출물), 5종 혼합효소 3.3 mg (α-아밀라아제, 락타아제, 셀룰라아제, 프로테아제, 리파아제), 동결건조 파인애플 분말 30%, 비타민 B1, 판토텐산(B5), 비오틴(B7)",
+        specUseLabel: "섭취량 및 방법",
+        specUseVal: "1일 1회, 1회 1포(2 g)를 그대로 섭취하거나 시원한 물 또는 미지근한 음료에 타서 섭취",
+        specMfgLabel: "미국 공식 유통",
+        specMfgVal: "Atomy America Inc. (33801 1st Way S #301, Federal Way, WA 98003)",
+        specStoreLabel: "보관 및 주의사항",
+        specStoreVal: "동결건조 파인애플 분말 특성상 고온다습하거나 직사광선에 노출되면 굳을 수 있으므로 서늘하고 건조한 곳에 보관하십시오. 분말 속 검은 점은 파인애플 과육의 천연 섬유질이며, 과량 섭취 시 설사를 유발할 수 있습니다.",
+        howEyebrow: "DAILY ROUTINE",
+        howTitle: "섭취 방법",
+        step1Title: "이지컷 스틱 개봉하기",
+        step1Desc: "식사 후나 속이 더부룩할 때 2g 스틱 1포를 절취선(Easy-Cut)을 따라 간편하게 뜯습니다.",
+        step2Title: "그대로 또는 미온수와 섭취",
+        step2Desc: "고운 파인애플 분말을 입안에서 천천히 녹여 드시거나, 효소 보호를 위해 뜨거운 물 대신 시원한 물·미지근한 물과 함께 드세요.",
+        step3Title: "하루 1포로 30일 루틴",
+        step3Desc: "1박스(30포)로 한 달간 매일 가볍고 상쾌한 식후 습관을 완성하세요.",
+        faqEyebrow: "QUESTIONS & ANSWERS",
+        faqTitle: "자주 묻는 질문 (FAQ)",
+        faq1Q: "애터미 미국 공식몰 회원가와 PV는 얼마인가요?",
+        faq1A: "애터미 미국 공식몰(us.atomy.com) 기준 파인자임 리뉴얼 1박스(2g × 30포)는 $19.00 USD이며 10,000 PV가 적립됩니다. (주별 세금 별도)",
+        faq2Q: "애터미 무료 회원가입은 어떻게 하나요?",
+        faq2A: "애터미 회원가입은 가입비나 월간 의무 구매 조건이 전혀 없는 무료 멤버십입니다. 상단 또는 하단의 [무료 회원가입] 버튼을 누르시거나 아래 QR 코드를 스캔하시면 애터미 드림센터 안내로 간편하게 가입하실 수 있습니다.",
+        faq3Q: "분말 속 작은 검은 점은 무엇이며, 뜨거운 물에 타도 되나요?",
+        faq3A: "분말 속 작은 검은 점은 파인애플 과육에서 유래한 천연 식이섬유이므로 안심하고 드셔도 됩니다. 효소는 높은 열에 약하므로 뜨거운 물은 피하시고 분말 그대로 드시거나 시원한 물·미지근한 물과 함께 섭취해 주세요.",
+        faq4Q: "미국 내 무료배송 기준은 어떻게 되나요?",
+        faq4A: "애터미 미국 본토 개인 주문 기준 세전 $120 이상 구매 시 무료배송이 적용됩니다. (APO/FPO/DPO는 $250 이상, 알래스카·하와이·푸에르토리코 등 미국령은 $600 이상 무료배송) 헤모힘, 유산균, 비타민 등 다른 애터미 제품과 합산 주문하시면 편리하게 무료배송 혜택을 받으실 수 있습니다.",
+        supportEyebrow: "GLOBAL SUPPORT",
+        supportTitle: "글로벌 리더십 상담 및 안내",
+        leaderCenter: "애터미 드림센터",
+        leaderName: "이상수 본부장",
+        leaderBrand: "애터미 글로벌 리더십",
+        leaderSlogan: "절대품질 절대가격",
+        btnCopyId: "아이디 복사",
+        btnCopyUrl: "현재 페이지 주소 복사",
+        qrTitle: "애터미 무료 회원가입",
+        qrSubtitle: "스마트폰으로 QR을 스캔하세요",
+        qrFallback: "회원가입 링크가 업데이트 중입니다. 아래 연락처로 문의해 주세요.",
+        discTitle: "미국 FDA 건강기능식품 안내문",
+        discText: "* 본 설명은 미국 식품의약국(FDA)의 평가를 받지 않았으며, 본 제품은 질병의 진단, 치료, 경감 또는 예방을 목적으로 하는 의약품이 아닙니다. 애터미 미국 공식몰 제품 정보를 바탕으로 작성되었습니다.",
+        msgUrlCopied: "Page URL Copied!",
+        msgLocalFile: "This is a local file address. Deploy the page online to share a public URL.",
+        msgIdCopied: "아이디가 복사되었습니다: blue4world"
+      }
+    };
+
+    function isValidHttpUrl(str) {
+      if (!str || typeof str !== "string") return false;
+      const trimmed = str.trim();
+      if (!/^https?:\/\//i.test(trimmed)) return false;
+      try {
+        const u = new URL(trimmed);
+        return u.protocol === "http:" || u.protocol === "https:";
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function setLang(lang) {
+      if (!translations[lang]) lang = "en";
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang-btn") === lang);
+      });
+
+      const dict = translations[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+    }
+
+    function setViewMode(mode) {
+      currentView = mode === "pc" ? "pc" : "mobile";
+      document.body.classList.remove("view-mobile", "view-pc");
+      document.body.classList.add("view-" + currentView);
+
+      document.querySelectorAll(".view-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-view-btn") === currentView);
+      });
+    }
+
+    function handleImgError(imgEl, placeholderId) {
+      imgEl.style.display = "none";
+      const ph = document.getElementById(placeholderId);
+      if (ph) ph.classList.add("visible");
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest(".faq-item");
+      const isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    }
+
+    function applyLinksAndQr() {
+      const hasBuy = isValidHttpUrl(activeBuyUrl);
+      const hasSignup = isValidHttpUrl(activeSignupUrl);
+
+      document.querySelectorAll(".js-buy-link").forEach((a) => {
+        if (hasBuy) {
+          a.href = activeBuyUrl.trim();
+          a.classList.remove("is-disabled");
+          a.removeAttribute("aria-disabled");
+        } else {
+          a.href = "#";
+          a.classList.add("is-disabled");
+          a.setAttribute("aria-disabled", "true");
+        }
+      });
+
+      document.querySelectorAll(".js-signup-link").forEach((a) => {
+        if (hasSignup) {
+          a.href = activeSignupUrl.trim();
+          a.classList.remove("is-disabled");
+          a.removeAttribute("aria-disabled");
+        } else {
+          a.href = "#";
+          a.classList.add("is-disabled");
+          a.setAttribute("aria-disabled", "true");
+        }
+      });
+
+      const notice = document.getElementById("heroLinkNotice");
+      if (notice) {
+        notice.classList.toggle("visible", !hasBuy && !hasSignup);
+      }
+
+      const qrBox = document.getElementById("qrCanvasBox");
+      const qrFallback = document.getElementById("qrFallbackMsg");
+      const canvas = document.getElementById("qrCanvas");
+
+      if (hasSignup && canvas) {
+        qrBox.style.display = "inline-flex";
+        qrFallback.style.display = "none";
+        renderQrCodeToCanvas(canvas, activeSignupUrl.trim());
+      } else {
+        if (qrBox) qrBox.style.display = "none";
+        if (qrFallback) qrFallback.style.display = "block";
+      }
+    }
+
+    function showCopyFeedback(text) {
+      const el = document.getElementById("copyFeedback");
+      if (el) el.textContent = text;
+    }
+
+    function fallbackCopy(str, onDone) {
+      const ta = document.createElement("textarea");
+      ta.value = str;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        onDone();
+      } catch (e) {
+        onDone();
+      }
+      document.body.removeChild(ta);
+    }
+
+    function copyText(text, label) {
+      const doneMsg = translations[currentLang].msgIdCopied || ("Copied: " + text);
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => showCopyFeedback(doneMsg)).catch(() => fallbackCopy(text, () => showCopyFeedback(doneMsg)));
+      } else {
+        fallbackCopy(text, () => showCopyFeedback(doneMsg));
+      }
+    }
+
+    function copyCurrentPageUrl() {
+      const url = window.location.href;
+      if (/^file:\/\//i.test(url)) {
+        showCopyFeedback(translations[currentLang].msgLocalFile);
+        return;
+      }
+      const doneMsg = translations[currentLang].msgUrlCopied;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(() => showCopyFeedback(doneMsg)).catch(() => fallbackCopy(url, () => showCopyFeedback(doneMsg)));
+      } else {
+        fallbackCopy(url, () => showCopyFeedback(doneMsg));
+      }
+    }
+
+    /* Worker-Only Admin Logic (?admin=1) */
+    function initAdminIfRequested() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("admin") === "1") {
+        const panel = document.getElementById("adminPanel");
+        if (panel) {
+          panel.classList.add("open");
+          document.getElementById("buyUrlInput").value = activeBuyUrl || "";
+          document.getElementById("signupUrlInput").value = activeSignupUrl || "";
+        }
+      }
+    }
+
+    function setAdminStatus(msg) {
+      const el = document.getElementById("adminStatus");
+      if (el) el.textContent = msg;
+    }
+
+    function applyAdminPreview() {
+      const buyVal = document.getElementById("buyUrlInput").value.trim();
+      const signupVal = document.getElementById("signupUrlInput").value.trim();
+
+      if (buyVal && !isValidHttpUrl(buyVal)) {
+        setAdminStatus("오류: 구매 링크(Buy Now URL)는 http:// 또는 https:// 로 시작하는 올바른 주소여야 합니다.");
+        return false;
+      }
+      if (signupVal && !isValidHttpUrl(signupVal)) {
+        setAdminStatus("오류: 회원가입 링크(Free Sign-Up URL)는 http:// 또는 https:// 로 시작하는 올바른 주소여야 합니다.");
+        return false;
+      }
+
+      activeBuyUrl = buyVal;
+      activeSignupUrl = signupVal;
+      applyLinksAndQr();
+      setAdminStatus("현재 화면에 링크와 QR 코드가 적용되었습니다. 테스트 후 [2. 전 세계 배포용 index.html 파일 다운로드]를 눌러주세요.");
+      return true;
+    }
+
+    function testAdminUrl(type) {
+      const inputId = type === "buy" ? "buyUrlInput" : "signupUrlInput";
+      const val = document.getElementById(inputId).value.trim();
+      if (!isValidHttpUrl(val)) {
+        setAdminStatus("오류: 테스트할 올바른 https:// 주소를 먼저 입력해 주세요.");
+        return;
+      }
+      window.open(val, "_blank", "noopener,noreferrer");
+    }
+
+    function exportDeployableHtml() {
+      if (!applyAdminPreview()) return;
+
+      const buyVal = document.getElementById("buyUrlInput").value.trim();
+      const signupVal = document.getElementById("signupUrlInput").value.trim();
+
+      const cloneDoc = document.documentElement.cloneNode(true);
+      cloneDoc.setAttribute("lang", "en");
+
+      const cloneBody = cloneDoc.querySelector("body");
+      if (cloneBody) {
+        cloneBody.classList.remove("view-pc");
+        cloneBody.classList.add("view-mobile");
+      }
+
+      const cloneAdmin = cloneDoc.querySelector("#adminPanel");
+      if (cloneAdmin) {
+        cloneAdmin.classList.remove("open");
+      }
+
+      const cloneBuyInput = cloneDoc.querySelector("#buyUrlInput");
+      if (cloneBuyInput) cloneBuyInput.removeAttribute("value");
+      const cloneSignupInput = cloneDoc.querySelector("#signupUrlInput");
+      if (cloneSignupInput) cloneSignupInput.removeAttribute("value");
+
+      const cloneStatus = cloneDoc.querySelector("#adminStatus");
+      if (cloneStatus) cloneStatus.textContent = "";
+      const cloneCopyFb = cloneDoc.querySelector("#copyFeedback");
+      if (cloneCopyFb) cloneCopyFb.textContent = "";
+
+      const cloneScript = cloneDoc.querySelector("#appScript");
+      if (cloneScript) {
+        const configReplacement =
+          "const PUBLIC_CONFIG = {\n      buyUrl: " +
+          JSON.stringify(buyVal) +
+          ",\n      signupUrl: " +
+          JSON.stringify(signupVal) +
+          "\n    };";
+        cloneScript.textContent = cloneScript.textContent.replace(
+          /const PUBLIC_CONFIG = \{[\s\S]*?\};/,
+          configReplacement
+        );
+      }
+
+      const finalHtml = "<!DOCTYPE html>\n" + cloneDoc.outerHTML;
+      const blob = new Blob([finalHtml], { type: "text/html;charset=utf-8" });
+      const dlUrl = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = dlUrl;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(dlUrl), 1500);
+
+      setAdminStatus("완료! 다운로드된 index.html 파일을 Finezyme 폴더에 덮어쓴 뒤 Netlify에 업로드하세요.");
+    }
+
+    /* =========================================================================
+       SELF-CONTAINED ISO/IEC 18004 QR CODE GENERATOR (BYTE MODE, ECC LEVEL M)
+       ========================================================================= */
+    const QR_CORE = (function () {
+      const EXP = new Array(256);
+      const LOG = new Array(256);
+      let x = 1;
+      for (let i = 0; i < 255; i++) {
+        EXP[i] = x;
+        LOG[x] = i;
+        x <<= 1;
+        if (x & 0x100) x ^= 0x11d;
+      }
+      EXP[255] = EXP[0];
+
+      function gfMul(a, b) {
+        if (a === 0 || b === 0) return 0;
+        return EXP[(LOG[a] + LOG[b]) % 255];
+      }
+
+      function rsGeneratorPoly(deg) {
+        let poly = [1];
+        for (let i = 0; i < deg; i++) {
+          const next = new Array(poly.length + 1).fill(0);
+          const factor = EXP[i];
+          for (let j = 0; j < poly.length; j++) {
+            next[j] ^= poly[j];
+            next[j + 1] ^= gfMul(poly[j], factor);
+          }
+          poly = next;
+        }
+        return poly;
+      }
+
+      function rsCompute(data, ecLen) {
+        const gen = rsGeneratorPoly(ecLen);
+        const res = data.concat(new Array(ecLen).fill(0));
+        for (let i = 0; i < data.length; i++) {
+          const coef = res[i];
+          if (coef !== 0) {
+            for (let j = 0; j < gen.length; j++) {
+              res[i + j] ^= gfMul(gen[j], coef);
+            }
+          }
+        }
+        return res.slice(data.length);
+      }
+
+      const VERSIONS_M = [
+        null,
+        [1, 26, 10, 1, 16, 0, 0, []],
+        [2, 44, 16, 1, 28, 0, 0, [6, 18]],
+        [3, 70, 26, 1, 44, 0, 0, [6, 22]],
+        [4, 100, 18, 2, 32, 0, 0, [6, 26]],
+        [5, 134, 24, 2, 43, 0, 0, [6, 30]],
+        [6, 172, 16, 4, 27, 0, 0, [6, 34]],
+        [7, 196, 18, 4, 31, 0, 0, [6, 22, 38]],
+        [8, 242, 22, 2, 38, 2, 39, [6, 24, 42]],
+        [9, 292, 22, 3, 36, 2, 37, [6, 26, 46]],
+        [10, 346, 26, 4, 43, 1, 44, [6, 28, 50]]
+      ];
+
+      function encodeBytes(str) {
+        const utf8 = new TextEncoder().encode(str);
+        let ver = 1;
+        for (; ver <= 10; ver++) {
+          const info = VERSIONS_M[ver];
+          const dataCap = info[3] * info[4] + info[5] * info[6];
+          const overhead = ver <= 9 ? 2 : 3;
+          if (utf8.length + overhead <= dataCap) break;
+        }
+        if (ver > 10) ver = 10;
+
+        const info = VERSIONS_M[ver];
+        const dataCap = info[3] * info[4] + info[5] * info[6];
+        const bits = [];
+        function pushBits(val, len) {
+          for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1);
+        }
+
+        pushBits(0b0100, 4);
+        const countBits = ver <= 9 ? 8 : 16;
+        const maxBytes = dataCap - (ver <= 9 ? 2 : 3);
+        const payload = utf8.slice(0, maxBytes);
+        pushBits(payload.length, countBits);
+        for (let i = 0; i < payload.length; i++) pushBits(payload[i], 8);
+
+        const capBits = dataCap * 8;
+        const term = Math.min(4, capBits - bits.length);
+        pushBits(0, term);
+        while (bits.length % 8 !== 0) bits.push(0);
+
+        const dataBytes = [];
+        for (let i = 0; i < bits.length; i += 8) {
+          let b = 0;
+          for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
+          dataBytes.push(b);
+        }
+
+        const pads = [0xec, 0x11];
+        let pIdx = 0;
+        while (dataBytes.length < dataCap) {
+          dataBytes.push(pads[pIdx % 2]);
+          pIdx++;
+        }
+
+        const ecPerBlock = info[2];
+        const g1Count = info[3], g1Len = info[4];
+        const g2Count = info[5], g2Len = info[6];
+        const dataBlocks = [];
+        const ecBlocks = [];
+        let offset = 0;
+
+        for (let b = 0; b < g1Count; b++) {
+          const slice = dataBytes.slice(offset, offset + g1Len);
+          offset += g1Len;
+          dataBlocks.push(slice);
+          ecBlocks.push(rsCompute(slice, ecPerBlock));
+        }
+        for (let b = 0; b < g2Count; b++) {
+          const slice = dataBytes.slice(offset, offset + g2Len);
+          offset += g2Len;
+          dataBlocks.push(slice);
+          ecBlocks.push(rsCompute(slice, ecPerBlock));
+        }
+
+        const finalCodewords = [];
+        const maxDataLen = Math.max(g1Len, g2Len);
+        for (let i = 0; i < maxDataLen; i++) {
+          for (let b = 0; b < dataBlocks.length; b++) {
+            if (i < dataBlocks[b].length) finalCodewords.push(dataBlocks[b][i]);
+          }
+        }
+        for (let i = 0; i < ecPerBlock; i++) {
+          for (let b = 0; b < ecBlocks.length; b++) {
+            finalCodewords.push(ecBlocks[b][i]);
+          }
+        }
+
+        return { ver, codewords: finalCodewords, align: info[7] };
+      }
+
+      function buildMatrix(str) {
+        const { ver, codewords, align } = encodeBytes(str);
+        const size = ver * 4 + 17;
+        const grid = Array.from({ length: size }, () => new Array(size).fill(null));
+        const func = Array.from({ length: size }, () => new Array(size).fill(false));
+
+        function setFunc(r, c, val) {
+          if (r >= 0 && r < size && c >= 0 && c < size) {
+            grid[r][c] = val ? 1 : 0;
+            func[r][c] = true;
+          }
+        }
+
+        function placeFinder(r0, c0) {
+          for (let dr = -1; dr <= 7; dr++) {
+            for (let dc = -1; dc <= 7; dc++) {
+              const r = r0 + dr, c = c0 + dc;
+              if (r < 0 || r >= size || c < 0 || c >= size) continue;
+              const inOuter = dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6;
+              const inRing = dr === 0 || dr === 6 || dc === 0 || dc === 6;
+              const inCore = dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4;
+              setFunc(r, c, inOuter && (inRing || inCore));
+            }
+          }
+        }
+
+        placeFinder(0, 0);
+        placeFinder(0, size - 7);
+        placeFinder(size - 7, 0);
+
+        for (let i = 0; i < align.length; i++) {
+          for (let j = 0; j < align.length; j++) {
+            const ar = align[i], ac = align[j];
+            if (func[ar][ac]) continue;
+            for (let dr = -2; dr <= 2; dr++) {
+              for (let dc = -2; dc <= 2; dc++) {
+                const isDark = Math.abs(dr) === 2 || Math.abs(dc) === 2 || (dr === 0 && dc === 0);
+                setFunc(ar + dr, ac + dc, isDark);
+              }
+            }
+          }
+        }
+
+        for (let i = 8; i < size - 8; i++) {
+          if (!func[6][i]) setFunc(6, i, i % 2 === 0);
+          if (!func[i][6]) setFunc(i, 6, i % 2 === 0);
+        }
+
+        setFunc(size - 8, 8, true);
+        for (let i = 0; i < 9; i++) {
+          if (!func[8][i]) setFunc(8, i, false);
+          if (!func[i][8]) setFunc(i, 8, false);
+        }
+        for (let i = 0; i < 8; i++) {
+          if (!func[8][size - 1 - i]) setFunc(8, size - 1 - i, false);
+          if (!func[size - 1 - i][8]) setFunc(size - 1 - i, 8, false);
+        }
+
+        if (ver >= 7) {
+          for (let i = 0; i < 6; i++) {
+            for (let j = 0; j < 3; j++) {
+              setFunc(size - 11 + j, i, false);
+              setFunc(i, size - 11 + j, false);
+            }
+          }
+        }
+
+        const bitStream = [];
+        for (let i = 0; i < codewords.length; i++) {
+          for (let b = 7; b >= 0; b--) bitStream.push((codewords[i] >>> b) & 1);
+        }
+
+        let bitIdx = 0;
+        let up = true;
+        for (let right = size - 1; right >= 1; right -= 2) {
+          if (right === 6) right = 5;
+          for (let step = 0; step < size; step++) {
+            const r = up ? size - 1 - step : step;
+            for (let dx = 0; dx < 2; dx++) {
+              const c = right - dx;
+              if (!func[r][c]) {
+                const bit = bitIdx < bitStream.length ? bitStream[bitIdx++] : 0;
+                const masked = ((r + c) % 2 === 0) ? (bit ^ 1) : bit;
+                grid[r][c] = masked;
+              }
+            }
+          }
+          up = !up;
+        }
+
+        const fmtBits = [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0];
+        for (let i = 0; i <= 5; i++) grid[8][i] = fmtBits[i];
+        grid[8][7] = fmtBits[6];
+        grid[8][8] = fmtBits[7];
+        grid[7][8] = fmtBits[8];
+        for (let i = 9; i < 15; i++) grid[14 - i][8] = fmtBits[i];
+
+        for (let i = 0; i < 8; i++) grid[8][size - 1 - i] = fmtBits[14 - i];
+        for (let i = 0; i < 7; i++) grid[size - 1 - i][8] = fmtBits[i];
+
+        const VER_BITS = {
+          7: 0x07c94,
+          8: 0x085bc,
+          9: 0x09a99,
+          10: 0x0a4d3
+        };
+        if (ver >= 7 && VER_BITS[ver]) {
+          const vb = VER_BITS[ver];
+          for (let i = 0; i < 18; i++) {
+            const bit = (vb >>> i) & 1;
+            const r = Math.floor(i / 3);
+            const c = size - 11 + (i % 3);
+            grid[r][c] = bit;
+            grid[c][r] = bit;
+          }
+        }
+
+        return grid;
+      }
+
+      return { buildMatrix };
+    })();
+
+    function renderQrCodeToCanvas(canvas, text) {
+      const matrix = QR_CORE.buildMatrix(text);
+      const count = matrix.length;
+      const quiet = 4;
+      const total = count + quiet * 2;
+      const pxSize = 220;
+      canvas.width = pxSize;
+      canvas.height = pxSize;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, 0, pxSize, pxSize);
+
+      const cell = pxSize / total;
+      ctx.fillStyle = "#000000";
+      for (let r = 0; r < count; r++) {
+        for (let c = 0; c < count; c++) {
+          if (matrix[r][c]) {
+            const x = Math.floor((c + quiet) * cell);
+            const y = Math.floor((r + quiet) * cell);
+            const w = Math.ceil((c + quiet + 1) * cell) - x;
+            const h = Math.ceil((r + quiet + 1) * cell) - y;
+            ctx.fillRect(x, y, w, h);
+          }
+        }
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      setLang("en");
+      setViewMode("mobile");
+      applyLinksAndQr();
+      initAdminIfRequested();
+    });
+  </script>
+
+</body></html>
